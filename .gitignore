@@ -1,0 +1,10 @@
+/grammars/
+target/
+.env
+README.zh-CN.md
+/.zed/tasks.json
+http-client.private.env.json
+.http-client-env
+.zed-http-env
+.http-client/
+extension.wasm

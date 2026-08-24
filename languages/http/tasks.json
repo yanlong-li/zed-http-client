@@ -1,0 +1,24 @@
+[
+  {
+    "label": "HTTP Client: run request",
+    "command": "http-client run \"$ZED_FILE\" --line \"$ZED_ROW\"",
+    "tags": ["http-request"],
+    "save": "current",
+    "reveal": "always",
+    "use_new_terminal": false
+  },
+  {
+    "label": "HTTP Client: run all requests in file",
+    "command": "http-client run \"$ZED_FILE\" --all",
+    "save": "current",
+    "reveal": "always",
+    "use_new_terminal": false
+  },
+  {
+    "label": "HTTP Client: select environment",
+    "command": "http-client env \"$ZED_FILE\" --select",
+    "save": "current",
+    "reveal": "always",
+    "use_new_terminal": false
+  }
+]

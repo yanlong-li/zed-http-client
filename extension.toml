@@ -1,0 +1,12 @@
+id = "http-client"
+name = "HTTP Client"
+version = "0.1.0"
+schema_version = 1
+authors = ["yanlong-li"]
+description = "HTTP request file language support with per-request runnables"
+repository = "https://github.com/yanlong-li/zed-http-client"
+languages = ["languages/http"]
+
+[grammars.http]
+repository = "https://github.com/rest-nvim/tree-sitter-http"
+rev = "db8b4398de90b6d0b6c780aba96aaa2cd8e9202c"
