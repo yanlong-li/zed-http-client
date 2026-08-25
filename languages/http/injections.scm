@@ -8,6 +8,12 @@
 ((graphql_data) @injection.content
   (#set! injection.language "graphql"))
 
+; Inline response handlers use JetBrains-style {% ... %} JavaScript blocks.
+((res_handler_script
+  (script) @injection.content)
+  (#offset! @injection.content 0 2 0 -2)
+  (#set! injection.language "javascript"))
+
 ; JSON and XML may be represented as raw_body when their opening token is not
 ; sufficient for the HTTP grammar to classify the body. Use Content-Type then.
 ((request
